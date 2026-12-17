@@ -8,21 +8,21 @@ catalog:
   date-fns: 4.4.0
   react: &react_ver 19.3.0
   react-dom: *react_ver
-  rolldown: 1.4.0
-  rolldown-plugin-dts: 0.30.4
-  turbo: 2.11.13
+  rolldown: 1.5.0
+  rolldown-plugin-dts: 0.31.0
+  turbo: 2.11.14
   typescript: 7.0.2
-  vite: 8.4.1
+  vite: 8.4.2
   vitest: &vitest_ver 5.0.3
   '@biomejs/biome': 2.6.10
   '@date-fns/tz': 1.5.0
-  '@fast-check/vitest': 0.6.1
+  '@fast-check/vitest': 0.6.2
   '@fullcalendar/core': &fullcalendar_ver 6.1.21
   '@fullcalendar/daygrid': *fullcalendar_ver
   '@fullcalendar/interaction': *fullcalendar_ver
   '@fullcalendar/react': *fullcalendar_ver
   '@fullcalendar/timegrid': *fullcalendar_ver
-  '@types/node': 26.6.11
+  '@types/node': 26.6.12
   '@types/react': 19.3.3
   '@types/react-dom': 19.3.0
   '@vitejs/plugin-react': 6.3.1
